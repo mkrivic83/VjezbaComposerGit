@@ -1,0 +1,22 @@
+{
+    "name": "backend/composerexcercise",
+    "description": "Demo projekt sa vjezbe",
+    "type": "project",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Backend\\Composerexcercise\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Milan Krivic",
+            "email": "krivic.milan@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "fakerphp/faker": "^1.24",
+        "nesbot/carbon": "^3.11"
+    }
+}
